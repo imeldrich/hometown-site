@@ -1,0 +1,106 @@
+body {
+    text-align: center;
+    margin: 0;
+    text-shadow: 0 0 3px white;
+    color: #415a77;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* first section */
+
+#header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    background-image: url("images/heritage-town-bg.jpg");
+    background-size: cover;
+}
+
+h1 {
+    background: #e0e1dd;
+    padding: 15px 20px;
+    border-radius: 5px;
+    color: #415a77;
+}
+
+.taal-details {
+    background: #e0e1dd;
+    padding: 15px 20px;
+    border-radius: 5px;
+    max-width: 650px;
+    margin-top: 20px;
+    font-size: 20px;
+    line-height: 1.5;
+    color: #415a77;
+}
+
+/* second section */
+
+#activities {
+    background: #e0e1dd;
+    height: 600px;
+    padding: 20px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 0;
+}
+
+.activity-container{
+    display: flex;
+    justify-content: space-around;
+}
+
+.activity-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid #415a77;
+}
+
+.activity-description {
+    width: 300px;
+    font-size: 20px;
+    color: #415a77;
+    padding: 20px;
+}
+
+/* third section */
+
+.guide-card{
+    display: flex;
+    align-items: center;
+    background-color: #e0e1dd;
+    width: 800px;
+    margin: 50px auto;
+    border-bottom: 10px solid #415a77;
+    border-radius: 8px;
+}
+
+#avatar-guide {
+    width: 250px;
+    height: 350px;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+#guide-title {
+    font-size: 34px;
+    color: #415a77;
+}
+
+#guide-description {
+    font-size: 24px;
+    padding: 0 40px;
+    font-style: italic;
+    color: #415a77;
+}
+
+#guide-name {
+    font-size: 30px;
+    font-weight: bold;
+    color: #415a77;
+}
